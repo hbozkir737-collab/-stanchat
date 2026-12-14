@@ -1,0 +1,12 @@
+{
+  "name": "İstanChat — Canlı Sohbet, İzleme & Oyun",
+  "short_name": "İstanChat",
+  "description": "1v1 eşleşme, grup sohbeti, birlikte izleme, buz kırıcı oda ve 60 saniyelik düello uygulaması.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#090d16",
+  "theme_color": "#090d16",
+  "lang": "tr"
+}
